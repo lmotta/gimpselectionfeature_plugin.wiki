@@ -16,7 +16,7 @@ The GIMP have good tools to select regions in a image, how:
 
 
 ![mask overview](https://drive.google.com/uc?id=15fMyX4eySBRQjDysbbMYSAIq23SvvgF3)
-![mask overview](https://drive.google.com/open?id=1rPdHvhHewzd0WD9ydio-hBytUp-cTWfQ)
+![mask overview](https://drive.google.com/uc?id=1rPdHvhHewzd0WD9ydio-hBytUp-cTWfQ)
 
 * The plugin send the screenshot of map canvas to GIMP(Send button).
 The screenshot will have only the visible layers, being them, rasters and gimp_selection(polygons)
@@ -35,5 +35,5 @@ The geometries fetched can be setting with some parameters.
 * For do the communicate between QGIS with GIMP,  send image and fetch the features, is necessary run the plugin in GIMP.
 
 
-![mask overview](https://drive.google.com/open?id=1bxHQJqrkOLJIRzDe76IVuf9qZVEBzp5n)
-![mask overview](https://drive.google.com/open?id=1xpQvMKWsf433f_-w-XG8kHk9JC0iIDwh)
+![mask overview](https://drive.google.com/uc?id=1bxHQJqrkOLJIRzDe76IVuf9qZVEBzp5n)
+![mask overview](https://drive.google.com/uc?id=1xpQvMKWsf433f_-w-XG8kHk9JC0iIDwh)
