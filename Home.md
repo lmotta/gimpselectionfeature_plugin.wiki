@@ -21,19 +21,19 @@ The GIMP have good tools to select regions in a image, how:
 
 ![panel](https://drive.google.com/uc?id=1rPdHvhHewzd0WD9ydio-hBytUp-cTWfQ)
 
-* The plugin send the screenshot of map canvas to GIMP(Send button).
+* The plugin send the screenshot of map canvas to GIMP(QGIS->GIMP Send Image).
 The screenshot will have only the visible layers, being them, rasters and gimp_selection(polygons)
 
 * In the GIMP will be made the selection of regions.
 
-* The regions made in GIMP will be fetch how features(Get button).
+* The regions made in GIMP will be fetch how features(GIMP->QGIS Get features).
 The geometries fetched can be setting with some parameters.
   * Annotation: Fill this value how attribute of layer.
   * Remove area: Removes regions with a certain amount of pixels.
   * Remove vertex: Remove vertices with a minimum of azimuth's degrees of its neighbours.
   * Smooth: [Smooths a geometry by rounding off corners using the Chaikin algorithm](https://qgis.org/api/classQgsGeometry.html#aeeb87ca00241a6e4e8ca7a168c30e8be)
 
-* The last fetch can be remove(Remove button)
+* The last fetch can be remove(GIMP->QGIS Remove last features)
 
 * For do the communicate between QGIS with GIMP,  send image and fetch the features, is necessary run the plugin in GIMP.
 
