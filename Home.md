@@ -47,4 +47,4 @@ The geometries fetched can be setting with some parameters.
 * Video
 
 
-![video](https://youtu.be/Su9bidbhIlc)
+[![video](http://img.youtube.com/vi/Su9bidbhIlc/0.jpg)](http://www.youtube.com/watch?v=Su9bidbhIlc)
