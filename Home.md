@@ -41,3 +41,5 @@ The geometries fetched can be setting with some parameters.
 ![run plugin](https://drive.google.com/uc?id=1bxHQJqrkOLJIRzDe76IVuf9qZVEBzp5n)
 
 ![message plugin](https://drive.google.com/uc?id=1xpQvMKWsf433f_-w-XG8kHk9JC0iIDwh)
+
+* Tested with GIMP 2.10.8
