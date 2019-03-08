@@ -73,5 +73,5 @@ The settings:
   ![alt-text-1](https://github.com/lmotta/gimpselectionfeature_plugin/blob/master/doc/gimp_border_new.png "Neighbor border in Gimp")  
   * Get features without adjust(Overlap and Gaps).
   ![alt-text-1](https://github.com/lmotta/gimpselectionfeature_plugin/blob/master/doc/overlap_gap.png "Overlaps and _gaps")  
-  * "Remove last features", "Adjust the borders" and "Get features" again. 
+  * "Remove last features", "Adjust the borders" and "Get features" again.  
 ![alt-text-1](https://github.com/lmotta/gimpselectionfeature_plugin/blob/master/doc/overlap_gap_fix.png "Overlaps and _gaps")
