@@ -10,7 +10,7 @@ The ***Gimp Selection Feature***  is a panel plugin that permit send the image o
 ## Steps: ##  
 
 * **Open GIMP :**  
-Run IBAMA plugin  
+Run IBAMA plugin
 ![alt-text-1](https://github.com/lmotta/gimpselectionfeature_plugin/blob/master/doc/plugingimp.png "Plugin Gimp")  
 ![alt-text-1](https://github.com/lmotta/gimpselectionfeature_plugin/blob/master/doc/plugingimprun.png "Plugin Gimp run")  
 
@@ -32,16 +32,16 @@ In example, the "Fuzzy Select" tool and removes the holes.
 ![alt-text-1](https://github.com/lmotta/gimpselectionfeature_plugin/blob/master/doc/getfeatures.png "Get features")  
 The button "Get Features" get the selection region how a feature in QGIS, creating the "gimp_selection" layer(polygon) if not exists.  
 The settings:
-* Annotation: The text to use for identify the polygon.
-* Remove area: The maximum size of area that will be remove.
-* Remove vertex: The limit angle between neighbours vertex, below this value the vertices will be remove.
-* Smooth(Chaikin algorithm):
+  * Annotation: The text to use for identify the polygon.
+  * Remove area: The maximum size of area that will be remove.
+  * Remove vertex: The limit angle between neighbours vertex, below this value the vertices will be remove.
+  * Smooth(Chaikin algorithm):
   * Level: Number of interations.
   * Fraction of line: Percentage of line to begin create vertex.
-* Ajust the borders: Remove overlap and gap between the borders between the new and the exists geometries.
+  * Ajust the borders: Remove overlap and gap between the borders between the new and the exists geometries.  
 
 * Getting the first feature:  
-![alt-text-1](https://github.com/lmotta/gimpselectionfeature_plugin/blob/master/doc/feature_first.png "First feature")  
+![alt-text-1](https://github.com/lmotta/gimpselectionfeature_plugin/blob/master/doc/feature_first.png "First feature")
 * Increase the "Remove area"(500 pixels), "Remove last features" and "Get features" again:  
 ![alt-text-1](https://github.com/lmotta/gimpselectionfeature_plugin/blob/master/doc/feature_two.png "Second feature")
 
@@ -62,16 +62,18 @@ The settings:
 ## Considerations: ##
 
 * The GIMP version tested was 2.10.8.
-* The CRS of gimp_selection layer is EPSG:4326
+* The CRS of 'gimp_selection' layer is EPSG:4326
 * If gimp_selection layer is visible, it is can send together with images.  
 ![alt-text-1](https://github.com/lmotta/gimpselectionfeature_plugin/blob/master/doc/visible_layers.png "Visible layers")
 ![alt-text-1](https://github.com/lmotta/gimpselectionfeature_plugin/blob/master/doc/visible_layers_plugin.png "Visible layers plugin")
 * Example of "Adjust the borders"
-  * "Send image" with gimp_selection layer.  
+  * "Send image" with 'gimp_selection' layer.  
   ![alt-text-1](https://github.com/lmotta/gimpselectionfeature_plugin/blob/master/doc/gimp_border.png "Border in Gimp")  
   * Create a selected region Create a selected region that is neighbor of other in Gimp.  
   ![alt-text-1](https://github.com/lmotta/gimpselectionfeature_plugin/blob/master/doc/gimp_border_new.png "Neighbor border in Gimp")  
-  * Get features without adjust(Overlap and Gaps).
+  * Get features without adjust(Overlap and Gaps).  
+
   ![alt-text-1](https://github.com/lmotta/gimpselectionfeature_plugin/blob/master/doc/overlap_gap.png "Overlaps and _gaps")  
-  * "Remove last features", "Adjust the borders" and "Get features" again.  
+  * "Remove last features", "Adjust the borders" and "Get features" again. 
+
 ![alt-text-1](https://github.com/lmotta/gimpselectionfeature_plugin/blob/master/doc/overlap_gap_fix.png "Overlaps and _gaps")
